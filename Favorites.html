@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favorites</title>
+    <link rel="stylesheet" href="favorite.css">
+</head>
+<body>
+    <section class="header">
+            <div class="Logo">
+                <a href="Header.html"><img class="header-logo" src="Assets/Images/logo-colored.png" alt="Brand Logo"></a>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search for products...">
+                <div class="dropdown">
+                    <div class="defaultOption">All Categories</div>
+                    <img class="expand" src="Assets/Images/expand_more.png" alt="">
+                        <ul class="ul">
+                            <li onclick="selectOption(this)">All Categories</li>
+                            <li onclick="selectOption(this)">Electronics</li>
+                            <li onclick="selectOption(this)">Fashion</li>
+                            <li onclick="selectOption(this)">Home & Garden</li>
+                            <li onclick="selectOption(this)">Health & Beauty</li>
+                            <li onclick="selectOption(this)">Toys & Games</li>
+                
+                </div>
+                <button type="submit">Search</button>
+            </div>
+
+            <div class="header-icons">
+              <a><img src="Assets/Images/Profile.png" alt="profile">Profile</a>
+              <a><img src="Assets/Images/Message.png" alt="messages">Message</a>
+              <a href="Favorites.html" class="fav-link">
+                <img src="Assets/Images/Orders.png" alt="favorites">Favorites
+                <span class="fav-count">0</span>
+              </a>              
+              <a href="Cart.html" class="cart-link">
+                <img src="Assets/Images/Cart.png" alt="my cart">Cart
+                <span class="cart-count">0</span>
+              </a>
+              
+            </div>
+        </section>
+
+        <section class="navbar-section">
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#">All Category</a></li>
+                    <li><a href="#">Hot Offers</a></li>
+                    <li><a href="#">Gift Boxes</a></li>
+                    <li><a href="#">Projects</a></li>
+                    <li><a href="#">Menu Items</a></li>
+                    <li><a href="#">Help</a></li>
+                </ul>
+            </nav>
+
+        </section>
+    
+    <h2>My Favorites</h2>
+    <div class="favorites-container">
+        <div class="favorites-items" id="favorites-items"></div>
+    </div>
+
+    <div class="footer">
+          
+            <img class="logo" src="Assets/Images/logo-colored.png" alt="">
+            <p>Best information about the company <br>goes here</p>
+            <div class="social">
+              <a href=""><img src="Assets/Images/fb.png" alt=""></a>
+              <a href=""><img src="Assets/Images/twitter.png" alt=""></a>
+              <a href=""><img src="Assets/Images/linkedin.png" alt=""></a>
+              <a href=""><img src="Assets/Images/insta.png" alt=""></a>
+              <a href=""><img src="Assets/Images/youtube.png" alt=""></a>
+            </div>
+            <div class="footer-box">
+              <div class="box">
+                <h4>About</h4>
+                <p>About Us</p>
+                <p>Find Store</p>
+                <p>Categories</p>
+                <p>Blogs</p>
+              </div>
+              <div class="box">
+                <h4>Partnership</h4>
+                <p>About Us</p>
+                <p>Find Store</p>
+                <p>Categories</p>
+                <p>Blogs</p>
+              </div>
+              <div class="box">
+                <h4>Information</h4>
+                <p>Help Center</p>
+                <p>Money Refund</p>
+                <p>Shipping</p>
+                <p>Contact Us</p>
+              </div>
+              <div class="box">
+                <h4>For Users</h4>
+                <p>Login</p>
+                <p>Register</p>
+                <p>Settings</p>
+                <p>My Oredrs</p>
+              </div>
+              <div class="box">
+                <h4>Get App</h4>
+                <img src="Assets/Images/playstore.png" alt="">
+                <img src="Assets/Images/apple.png" alt="">
+              </div>
+            </div>
+
+            <div class="footer-bottom">
+              <p class="design">© 2023 E-Commerce Web Design. All rights reserved.</p>
+              <p class="privacy">Privacy Policy | Terms of Service</p>
+            </div>
+            
+        </div>
+
+    <script>
+        // Load favorites from localStorage
+        let favorites = JSON.parse(localStorage.getItem('favorites')) || [];
+
+        const favoritesContainer = document.getElementById('favorites-items');
+
+        function renderFavorites() {
+            favoritesContainer.innerHTML = '';
+            
+            if (favorites.length === 0) {
+                favoritesContainer.innerHTML = '<p>Your favorites list is empty.</p>';
+                return;
+            }
+
+            favorites.forEach((item, index) => {
+                const itemDiv = document.createElement('div');
+                itemDiv.className = 'favorite-item';
+                
+                itemDiv.innerHTML = `
+                    <img src="${item.image}" class="item-image" />
+                    <div class="item-details">
+                        <div class="item-name">${item.name}</div>
+                        <div>Price: $${item.price.toFixed(2)}</div>
+                        <button class="add-to-cart" data-id="${item.id}">Add to Cart</button>
+                        <button class="remove-fav" data-index="${index}">Remove</button>
+                    </div>
+                `;
+                
+                favoritesContainer.appendChild(itemDiv);
+            });
+
+            // Update favorites count in header
+            updateFavCount();
+
+            // Add event listeners for remove buttons
+            document.querySelectorAll('.remove-fav').forEach(btn => {
+                btn.onclick = () => {
+                    const index = parseInt(btn.dataset.index);
+                    favorites.splice(index, 1);
+                    localStorage.setItem('favorites', JSON.stringify(favorites));
+                    renderFavorites();
+                };
+            });
+
+            // Add event listeners for add to cart buttons
+            document.querySelectorAll('.add-to-cart').forEach(btn => {
+                btn.onclick = () => {
+                    const id = btn.dataset.id;
+                    const item = favorites.find(i => i.id === id);
+                    
+                    if (item) {
+                        let cart = JSON.parse(localStorage.getItem('cart')) || [];
+                        const existing = cart.find(i => i.id === id);
+                        
+                        if (existing) {
+                            existing.qty += 1;
+                        } else {
+                            cart.push({...item, qty: 1});
+                        }
+                        
+                        localStorage.setItem('cart', JSON.stringify(cart));
+                        updateCartCount();
+                        alert(`${item.name} added to cart`);
+                    }
+                };
+            });
+        }
+
+        function updateFavCount() {
+            const favCountElements = document.querySelectorAll('.fav-count');
+            favCountElements.forEach(el => {
+                el.textContent = favorites.length;
+            });
+        }
+
+        // Initialize
+        renderFavorites();
+    </script>
+
+    <script src="common.js"></script>
+</body>
+</html>

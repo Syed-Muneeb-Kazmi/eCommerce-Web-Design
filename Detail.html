@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Detail</title>
+    <link rel="stylesheet" href="detail.css">
+</head>
+<body>
+        <section class="header">
+            <div class="Logo">
+                <a href="Header.html"><img class="header-logo" src="Assets/Images/logo-colored.png" alt="Brand Logo"></a>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search for products...">
+                <div class="dropdown">
+                    <div class="defaultOption">All Categories</div>
+                    <img class="expand" src="Assets/Images/expand_more.png" alt="">
+                        <ul class="ul">
+                            <li onclick="selectOption(this)">All Categories</li>
+                            <li onclick="selectOption(this)">Electronics</li>
+                            <li onclick="selectOption(this)">Fashion</li>
+                            <li onclick="selectOption(this)">Home & Garden</li>
+                            <li onclick="selectOption(this)">Health & Beauty</li>
+                            <li onclick="selectOption(this)">Toys & Games</li>
+                
+                </div>
+                <button type="submit">Search</button>
+            </div>
+
+            <div class="header-icons">
+              <a><img src="Assets/Images/Profile.png" alt="profile">Profile</a>
+              <a><img src="Assets/Images/Message.png" alt="messages">Message</a>
+              <a href="Favorites.html" class="fav-link">
+                <img src="Assets/Images/Orders.png" alt="favorites">Favorites
+                <span class="fav-count">0</span>
+              </a>              
+              <a href="Cart.html" class="cart-link">
+                <img src="Assets/Images/Cart.png" alt="my cart">Cart
+                <span class="cart-count">0</span>
+              </a>
+              
+            </div>
+        </section>
+
+        <section class="navbar-section">
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#">All Category</a></li>
+                    <li><a href="#">Hot Offers</a></li>
+                    <li><a href="#">Gift Boxes</a></li>
+                    <li><a href="#">Projects</a></li>
+                    <li><a href="#">Menu Items</a></li>
+                    <li><a href="#">Help</a></li>
+                </ul>
+            </nav>
+        </section>
+
+
+        <div class="breadcrumb" aria-label="breadcrumb">
+            <ul>
+                <li><a href="Header.html">Home</a></li>
+                <li><a href="Category.html">Category</a></li>
+                <li><a href="#">Subcategory</a></li>
+                <li aria-current="page">Current Page</li>
+            </ul>
+        </div>
+
+
+        <div class="product">
+            <div class="image">
+                <img id="main-image" src="Assets/Images/shirt-grey.jpg" alt="">
+                <div class="more-img">
+                    <div class="small-img-col">
+                        <img src="Assets/Images/shirt-grey.jpg" alt="" class="small-img">
+                    </div>
+                    <div class="small-img-col">
+                        <img src="Assets/Images/shirt1.jpg" alt="" class="small-img">
+                    </div>
+                    <div class="small-img-col">
+                        <img src="Assets/Images/shirt2.jpg" alt="" class="small-img">
+                    </div>
+                    <div class="small-img-col">
+                        <img src="Assets/Images/shirt3.jpg" alt="" class="small-img">
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="image-info">
+                <p class="stock">&#10003; In stock</p>
+                <h4>Mens Long Sleeve T-shirt Cotton Base Layer Slim Muscle</h4>
+                <div class="prod-rating">
+                    <span class="star">★★★★★</span>
+                    <p>7.5</p>
+                    <img src="Assets/Images/review.png" alt="">
+                    <p>32 reviews</p>
+
+                    <img src="Assets/Images/sold.png" alt="">
+                    <p>154 sold</p>
+                </div>
+
+                <div class="discounts">
+                    <div class="dis1">
+                        <h4>$98.00</h4>
+                        <p>30-100pcs</p>
+                    </div>
+                    <div class="dis1">
+                        <h4>$98.00</h4>
+                        <p>30-100pcs</p>
+                    </div>
+                    <div class="dis1">
+                        <h4>$98.00</h4>
+                        <p>30-100pcs</p>
+                    </div>
+                </div>
+                <table class="styled-table">
+                    <tr class="part">
+                        <td class="label">Price</td>
+                    <td class="value">Negotiable</td>
+                    </tr>
+                    
+                    <tr> 
+                        <td class="label">Type</td>
+                        <td class="value">Classic</td>
+                    </tr>
+                    <tr>
+                        <td class="label">Material</td>
+                        <td class="value">Cotton</td>
+                    </tr>
+                    <tr class="part">
+                        <td class="label">Design</td>
+                        <td class="value">Polo</td>
+                    </tr>
+                    
+                    
+                    <tr>
+                        <td class="label">Customization</td>
+                        <td class="value">Customized Logo</td>
+                    </tr>
+                    <tr>
+                        <td class="label">Protection</td>
+                        <td class="value">Refund Policy</td>
+                    </tr>
+                    <tr class="part">
+                        <td class="label">Warranty</td>
+                        <td class="value">2 Years full warranty</td>
+                    </tr>
+                    
+                </table>
+                
+                
+            </div>
+
+            <div class="seller-info">
+                <img src="Assets/Images/profile-image.jpg" class="profile-image">
+                <h5>Supplier Guanjoi Trading LLC</h5>
+
+                <div class="country">
+                    <img src="Assets/Images/gr.png" class="image1">
+                    <p>Germany, Berlin</p>
+                </div>
+                <div class="verify">
+                    <img src="Assets/Images/Verified.png" class="image1">
+                    <p>Verified Seller</p>
+                </div>
+                <div class="world">  
+                    <img src="Assets/Images/world.png" class="image1">
+                    <p>Worldwide Shipping</p>
+                </div>
+                <button>Send Inquiry</button>
+                <button>Seller's Profile</button>
+
+                <img src="Assets/Images/favorite.png" alt="">
+                <p>Save for later</p>
+                
+
+            </div>
+        </div>
+
+
+        <div class="description">
+           <ul class="navbar">
+                <li class="nav-item" data-content="description">Description</li>
+                <li class="nav-item" data-content="reviews">Reviews</li>
+                <li class="nav-item" data-content="shipping">Shipping</li>
+                <li class="nav-item" data-content="about">About</li>
+            </ul>
+            
+            <div id="content-area" class="content-area">
+                <!-- Content will be shown here -->
+                 
+                
+            </div>
+            <span id="hiddenContent" style="display: none;">
+                    Laborum, illum consectetur est eum libero impedit incidunt inventore minus nostrum ipsa? Sunt, rerum velit harum maiores quidem quibusdam saepe soluta atque cupiditate ullam fugiat accusamus reprehenderit. Hic at ratione quo aut sapiente architecto illo autem id tempora eum iste quisquam, perspiciatis assumenda veritatis aliquam quia obcaecati velit, minus, laboriosam quibusdam ad corporis facere dolorem vitae? Accusamus odit animi dignissimos quaerat commodi, sapiente voluptas perspiciatis quo magnam reprehenderit nulla, sint hic blanditiis numquam. Eius corrupti aliquam error accusamus animi ullam blanditiis repudiandae reprehenderit!  </span>
+            <p onclick="toggleContent()" class="toggleBtn">Read More</p> 
+            
+            <table class="desc-table">
+                <tr class="part">
+                    <td class="label">Model</td>
+                    <td class="value">#8786867</td>
+                </tr>
+                
+                <tr class="part"> 
+                    <td class="label">Style</td>
+                    <td class="value">Classic Style</td>
+                </tr>
+                <tr class="part">
+                    <td class="label">Certificate</td>
+                    <td class="value">ISO-898921212</td>
+                </tr>
+                <tr class="part">
+                    <td class="label">Size</td>
+                    <td class="value">Multiple Sizes</td>
+                </tr>
+                
+            </table>
+
+            <p>&#10003; Some great feature name here</p>
+            <p>&#10003; Lorem ipsum dolor sit amet, consectetur </p>
+            <p>&#10003; Duis aute irure dolor in reprehenderit</p>
+            <p>&#10003; Some great feature name here</p>
+        </div>
+
+        <div class="may-like">
+            <h4>You May Like</h4>
+            <div class="liked-items">
+                <div class="item">
+                    <img src="Assets/Images/coat.png" alt="">
+                    <h3>Mens Elegant Formal Blazer</h3>
+                    <p>$7.00 - $99.00</p>
+                </div>
+
+                <div class="item">
+                    <img src="Assets/Images/shirt.png" alt="">
+                    <h3>Men Shirt Sleeve Polo Contrast</h3>
+                    <p>$7.00 - $99.00</p>
+                </div>
+
+                <div class="item">
+                    <img src="Assets/Images/jacket.jpg" alt="">
+                    <h3>Mens Brown Winter Jacket</h3>
+                    <p>$7.00 - $99.00</p>
+                </div>
+
+                <div class="item">
+                    <img src="Assets/Images/shirt-grey.jpg" alt="">
+                    <h3>New Summer Men's  castrol T-Shirts</h3>
+                    <p>$7.00 - $99.00</p>
+                </div>
+
+                <div class="item">
+                    <img src="Assets/Images/bag.png" alt="">
+                    <h3>Bag</h3>
+                    <p>$7.00 - $99.00</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="related">
+            <h3>Related Items</h3>
+            <div class="related-items">
+                <div class="upper-related-items">
+                    <div class="item">
+                        <img src="Assets/Images/shirt.png" alt="Item 1">
+                        <h3>$10.30</h3>
+                        <p>T-Shirt for Men</p>
+                    </div>
+                    <div class="item">
+                        <img src="Assets/Images/short.png" alt="Item 2">
+                        <h3>$10.30</h3>
+                        <p>Jeans short for men</p>
+                    </div>
+                    <div class="item">
+                        <img src="Assets/Images/jacket.jpg" alt="Item 3">
+                        <h3>$12.50</h3>
+                        <p>Brown Winter Coat</p>
+                    </div>
+                    <div class="item">
+                        <img src="Assets/Images/bag.png" alt="Item 4">
+                        <h3>$34.00</h3>
+                        <p>Jeans Bag</p>
+                    </div>
+                    <div class="item">
+                        <img src="Assets/Images/wallet.png" alt="Item 5">
+                        <h3>$9.00</h3>
+                        <p>Leather Wallet</p>
+                    </div>
+                    <div class="item">
+                        <img src="Assets/Images/bottles.png" alt="Item 4">
+                        <h3>$7.99</h3>
+                        <p>Water Bottle</p>
+                    
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="banner">
+            <h3>Super discount on more than 100 USD</h3>
+            <p>Have you ever finally write dummy info</p>
+            <button>shop now</button>
+        </div>
+
+
+
+
+
+        <div class="footer">
+          
+            <img class="logo" src="Assets/Images/logo-colored.png" alt="">
+            <p>Best information about the company <br>goes here</p>
+            <div class="social">
+              <a href=""><img src="Assets/Images/fb.png" alt=""></a>
+              <a href=""><img src="Assets/Images/twitter.png" alt=""></a>
+              <a href=""><img src="Assets/Images/linkedin.png" alt=""></a>
+              <a href=""><img src="Assets/Images/insta.png" alt=""></a>
+              <a href=""><img src="Assets/Images/youtube.png" alt=""></a>
+            </div>
+            <div class="footer-box">
+              <div class="box">
+                <h4>About</h4>
+                <p>About Us</p>
+                <p>Find Store</p>
+                <p>Categories</p>
+                <p>Blogs</p>
+              </div>
+              <div class="box">
+                <h4>Partnership</h4>
+                <p>About Us</p>
+                <p>Find Store</p>
+                <p>Categories</p>
+                <p>Blogs</p>
+              </div>
+              <div class="box">
+                <h4>Information</h4>
+                <p>Help Center</p>
+                <p>Money Refund</p>
+                <p>Shipping</p>
+                <p>Contact Us</p>
+              </div>
+              <div class="box">
+                <h4>For Users</h4>
+                <p>Login</p>
+                <p>Register</p>
+                <p>Settings</p>
+                <p>My Oredrs</p>
+              </div>
+              <div class="box">
+                <h4>Get App</h4>
+                <img src="Assets/Images/playstore.png" alt="">
+                <img src="Assets/Images/apple.png" alt="">
+              </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="design">© 2023 E-Commerce Web Design. All rights reserved.</p>
+                <p class="privacy">Privacy Policy | Terms of Service</p>
+            </div>
+            
+        </div>
+
+
+        <script src="index3.js"></script>
+        <script src="common.js"></script>
+
+
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Initialize cart and favorites counts
+    updateCartCount();
+    updateFavCount();
+
+    // Get product details from localStorage
+    const product = JSON.parse(localStorage.getItem('currentProduct'));
+    
+    if (product) {
+        // Update main product image
+        const mainImage = document.getElementById('main-image');
+        if (mainImage) {
+            mainImage.src = product.image;
+            mainImage.alt = product.name;
+        }
+
+        // Update all small images to show the product image
+        document.querySelectorAll('.small-img').forEach(img => {
+            img.src = product.image;
+            img.alt = product.name;
+        });
+
+        // Update product info
+        const imageInfo = document.querySelector('.image-info');
+        if (imageInfo) {
+            // Product title
+            const title = imageInfo.querySelector('h4');
+            if (title) title.textContent = product.name;
+
+            // Product rating
+            const rating = imageInfo.querySelector('.prod-rating .star');
+            if (rating) rating.textContent = product.rating;
+
+            // Product price
+            const priceDisplays = imageInfo.querySelectorAll('.dis1 h4');
+            priceDisplays.forEach(price => {
+                price.textContent = `$${product.price.toFixed(2)}`;
+            });
+
+            // Product details table
+            const table = imageInfo.querySelector('.styled-table');
+            if (table) {
+                const rows = table.querySelectorAll('tr');
+                if (rows.length >= 3) {
+                    // Update type (row 2)
+                    rows[1].querySelector('.value').textContent = product.size;
+                    // Update material (row 3)
+                    rows[2].querySelector('.value').textContent = product.material;
+                    // Update design (row 4) - using color as design for this example
+                    rows[3].querySelector('.value').textContent = product.color;
+                }
+            }
+        }
+
+        // Update seller info
+        const sellerInfo = document.querySelector('.seller-info');
+        if (sellerInfo) {
+            const sellerName = sellerInfo.querySelector('h5');
+            if (sellerName) sellerName.textContent = product.seller;
+        }
+
+        // Update description
+        const contentArea = document.getElementById('content-area');
+        if (contentArea) {
+            contentArea.innerHTML = `<p>${product.description}</p>`;
+        }
+
+        // Add click event for small images
+        document.querySelectorAll('.small-img').forEach(img => {
+            img.addEventListener('click', function() {
+                document.getElementById('main-image').src = this.src;
+            });
+        });
+
+        // Initialize the "Read More" functionality
+        const hiddenContent = document.getElementById('hiddenContent');
+        const toggleBtn = document.querySelector('.toggleBtn');
+        if (hiddenContent && toggleBtn) {
+            toggleBtn.addEventListener('click', function() {
+                if (hiddenContent.style.display === 'none') {
+                    hiddenContent.style.display = 'inline';
+                    toggleBtn.textContent = 'Read Less';
+                } else {
+                    hiddenContent.style.display = 'none';
+                    toggleBtn.textContent = 'Read More';
+                }
+            });
+        }
+
+        // Initialize tab functionality
+        const navItems = document.querySelectorAll('.nav-item');
+        if (navItems) {
+            navItems.forEach(item => {
+                item.addEventListener('click', function() {
+                    // Remove active class from all items
+                    navItems.forEach(navItem => navItem.classList.remove('active'));
+                    
+                    // Add active class to clicked item
+                    this.classList.add('active');
+                    
+                    // Update content based on which tab was clicked
+                    const content = this.dataset.content;
+                    const contentArea = document.getElementById('content-area');
+                    if (contentArea) {
+                        switch(content) {
+                            case 'description':
+                                contentArea.innerHTML = `<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Optio repellat ex soluta beatae. Laborum eaque fuga doloribus, suscipit recusandae, voluptas qui enim, non vitae magnam excepturi perspiciatis quis ipsam accusamus fugiat totam nisi? Quidem labore quasi repudiandae facere dolorum sapiente ullam, eos cumque esse vero suscipit ea ut beatae in incidunt. Nemo voluptas perferendis tenetur unde aliquam at aspernatur quae necessitatibus dolorem ex neque vel, doloribus sequi repudiandae ullam exercitationem quibusdam autem, qui voluptatibus explicabo ad.</p>`;
+                                break;
+                            case 'reviews':
+                                contentArea.innerHTML = `
+                                <ul>
+                                    <li><strong>Jane D.</strong>: "Excellent quality and fast shipping!"</li>
+                                    <li><strong>Mike S.</strong>: "Very satisfied with my purchase. Will buy again."</li>
+                                    <li><strong>Emma R.</strong>: "Good value for the price."</li>
+                                </ul>`;
+                                break;
+                            case 'shipping':
+                                contentArea.innerHTML = `
+                                    <p>We offer worldwide shipping with the following options:</p>
+                                    <ul>
+                                    <li><strong>Standard Shipping:</strong> Estimated delivery in 5-7 business days.</li>
+                                    <li><strong>Express Shipping:</strong> Delivery within 2-3 business days (additional cost applies).</li>
+                                    <li><strong>Free Shipping:</strong> On orders over $50.</li>
+                                    </ul>
+                                    <p>Once your order is shipped, you will receive a confirmation email with tracking details.</p>`;
+                                break;
+                            case 'about':
+                                contentArea.innerHTML = `
+                                    <p>We are a trusted seller with over 10 years of experience in providing quality products. Our mission is to deliver excellent customer service and high-quality items at affordable prices.</p>
+                                    <p>Contact us anytime for support or questions about our products!</p>`;
+                                break;
+                        }
+                    }
+                });
+            });
+            
+            // Activate the first tab by default
+            if (navItems.length > 0) {
+                navItems[0].classList.add('active');
+            }
+        }
+    } else {
+        // If no product data found, show a message
+        const contentArea = document.getElementById('content-area');
+        if (contentArea) {
+            contentArea.innerHTML = '<p>Product not found. Please go back and try again.</p>';
+        }
+    }
+
+    // Function to update cart count
+    function updateCartCount() {
+        const cart = JSON.parse(localStorage.getItem('cart')) || [];
+        const totalItems = cart.reduce((sum, item) => sum + (item.qty || 1), 0);
+        document.querySelectorAll('.cart-count').forEach(el => {
+            el.textContent = totalItems;
+        });
+    }
+
+    // Function to update favorites count
+    function updateFavCount() {
+        const favorites = JSON.parse(localStorage.getItem('favorites')) || [];
+        document.querySelectorAll('.fav-count').forEach(el => {
+            el.textContent = favorites.length;
+        });
+    }
+});
+</script>
+</body>
+</html>

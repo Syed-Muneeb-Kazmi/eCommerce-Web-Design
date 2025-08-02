@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Category</title>
+    <link rel="stylesheet" href="category.css">
+
+
+    
+</head>
+<body>
+    <section class="header">
+            <div class="Logo">
+                <a href="Header.html"><img class="header-logo" src="Assets/Images/logo-colored.png" alt="Brand Logo"></a>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search for products...">
+                <div class="dropdown">
+                    <div class="defaultOption">All Categories</div>
+                    <img class="expand" src="Assets/Images/expand_more.png" alt="">
+                        <ul class="ul">
+                            <li onclick="selectOption(this)">All Categories</li>
+                            <li onclick="selectOption(this)">Electronics</li>
+                            <li onclick="selectOption(this)">Fashion</li>
+                            <li onclick="selectOption(this)">Home & Garden</li>
+                            <li onclick="selectOption(this)">Health & Beauty</li>
+                            <li onclick="selectOption(this)">Toys & Games</li>
+                
+                </div>
+                <button type="submit">Search</button>
+            </div>
+
+            <div class="header-icons">
+              <a><img src="Assets/Images/Profile.png" alt="profile">Profile</a>
+              <a><img src="Assets/Images/Message.png" alt="messages">Message</a>
+              <a href="Favorites.html" class="fav-link">
+                <img src="Assets/Images/Orders.png" alt="favorites">Favorites
+                <span class="fav-count">0</span>
+              </a>              
+              <a href="Cart.html" class="cart-link">
+                <img src="Assets/Images/Cart.png" alt="my cart">Cart
+                <span class="cart-count">0</span>
+              </a>
+              
+            </div>
+        </section>
+
+        <section class="navbar-section">
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#">All Category</a></li>
+                    <li><a href="#">Hot Offers</a></li>
+                    <li><a href="#">Gift Boxes</a></li>
+                    <li><a href="#">Projects</a></li>
+                    <li><a href="#">Menu Items</a></li>
+                    <li><a href="#">Help</a></li>
+                </ul>
+            </nav>
+        </section>
+
+        <div class="breadcrumb" aria-label="breadcrumb">
+            <ul>
+                <li><a href="Header.html">Home</a></li>
+                <li><a href="Category.html">Category</a></li>
+                <li><a href="#">Subcategory</a></li>
+                <li aria-current="page">Current Page</li>
+            </ul>
+        </div>
+
+        <div class="sidebox">
+            
+            <div class="category-box">
+                <h4>Category</h4>
+                <img src="Assets/Images/contract.png" alt="">
+
+                <ul class="category-list" id="categoryList">
+                    <li class="category-item">Mobile Accessory</li>
+                    <li class="category-item">Electronics</li>
+                    <li class="category-item">Smartphones</li>
+                    <li class="category-item">Modern tech</li>
+                    <li class="category-item">Tablets</li>
+                    <li class="category-item">Headphones</li>
+                    
+                </ul>
+                <li id="toggleButton" class="toggle-btn">See All</li>
+            </div>
+
+            
+            <div class="brand-box">
+                <h4>Brands</h4>
+                <img src="Assets/Images/contract.png" alt="">
+                <ul class="brand-list" id="brandList">
+
+                    <li class="brand-item"><input type="checkbox" /> Samsung</li>
+                    <li class="brand-item"><input type="checkbox" /> Apple</li>
+                    <li class="brand-item"><input type="checkbox" /> Huawei</li>
+                    <li class="brand-item"><input type="checkbox" /> Poco</li>
+                    <li class="brand-item"><input type="checkbox" /> Lenovo</li>
+                    <li class="brand-item"><input type="checkbox" /> Nokia</li>
+                    <li class="brand-item"><input type="checkbox" /> Vivo</li>
+                </ul>
+                <li id="toggleButton1" class="toggle-btn">See All</li>
+            </div>
+
+            <div class="feature-box">
+                <h4>Features</h4>
+                <img src="Assets/Images/contract.png" alt="">
+
+                <ul class="feature-list" id="featureList">
+
+                    <li class="feature-item"><input type="checkbox" /> Metallic</li>
+                    <li class="feature-item"><input type="checkbox" /> Plastic Cover</li>
+                    <li class="feature-item"><input type="checkbox" /> 8GB RAM</li>
+                    <li class="feature-item"><input type="checkbox" /> Super Power</li>
+                    <li class="feature-item"><input type="checkbox" /> Large Memory</li>
+                    <li class="feature-item"><input type="checkbox" /> 48MP Camera</li>
+                    <li class="feature-item"><input type="checkbox" /> 4G Phones</li>
+                </ul>
+                <li id="toggleButton2" class="toggle-btn">See All</li>
+            </div>
+
+            <div class="price-box">
+                <h4>Price Range</h4>
+                <img src="Assets/Images/contract.png" alt="">
+
+
+                <div class="slider">
+                    <div class="price-slider"></div>
+                </div>
+            
+
+                <!-- Slider -->
+                <div class="range-input">
+                    <input type="range" class="min-range" min="0" max="10000" value="2500" step="1">
+                    <input type="range" class="max-range" min="0" max="10000" value="8500" step="1">
+                </div>
+
+                <div class="price-input">
+                    <div class="price-field1">
+                        <span>Minimum Price</span>
+                        <input type="number" class="min-input" value="2500">
+                    </div>
+                    <div class="price-field2">
+                        <span>Maximum Price</span>
+                        <input type="number" class="max-input" value="8500">
+                    </div>
+                </div>
+                
+
+                <button>Apply</button>
+
+                
+            </div>
+
+            <div class="condition-box">
+                <h4>Condition</h4>
+                <img src="Assets/Images/contract.png" alt="">
+                <br>
+                <input type="radio" name="condition" id="Any">
+                <label for="Any">Any</label><br>
+
+                <input type="radio" name="condition" id="Refurbished">
+                <label for="Refurbished">Refurbished</label><br>
+
+                <input type="radio" name="condition" id="Brand New">
+                <label for="Brand New">Brand New</label><br>
+
+                <input type="radio" name="condition" id="Old Items">
+                <label for="Old Items">Old Items</label>
+            </div>
+
+            <div class="rating-box">
+                <h4>Ratings</h4>
+                <img src="Assets/Images/contract.png" alt="">
+                
+                <div class="rating-column">
+                
+                <!-- Row 1 -->
+                <label class="rating-row">
+                    <input type="radio" name="rating" id="rating1" />
+                    <div class="stars rating1">
+                    <span class="star">★</span>
+                    <span class="star">☆</span>
+                    <span class="star">☆</span>
+                    <span class="star">☆</span>
+                    <span class="star">☆</span>
+                    </div>
+                </label>
+                
+                <!-- Row 2 -->
+                <label class="rating-row">
+                    <input type="radio" name="rating" id="rating2" />
+                    <div class="stars rating2">
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">☆</span>
+                    <span class="star">☆</span>
+                    <span class="star">☆</span>
+                    </div>
+                </label>
+                
+                <!-- Row 3 -->
+                <label class="rating-row">
+                    <input type="radio" name="rating" id="rating3" />
+                    <div class="stars rating3">
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">☆</span>
+                    <span class="star">☆</span>
+                    </div>
+                </label>
+                
+                <!-- Row 4 -->
+                <label class="rating-row">
+                    <input type="radio" name="rating" id="rating4" />
+                    <div class="stars rating4">
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">☆</span>
+                    </div>
+                </label>
+                
+                <!-- Row 5 -->
+                <label class="rating-row">
+                    <input type="radio" name="rating" id="rating5" />
+                    <div class="stars rating5">
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    <span class="star">★</span>
+                    </div>
+                </label>
+                
+                </div>
+            </div>
+        </div>
+
+        <div class="top-content">
+            <p>12,911 items in <h4>Mobile accessory</h4></p>
+
+            <input type="checkbox" name="verify" id="verify">
+            <label for="verify">Verified Only</label>
+
+            <div class="dropdown">
+                <div class="defaultOption1">Featured</div>
+                    <img class="expand1" src="Assets/Images/expand_more.png" alt="">
+                        <ul class="ul1">
+                            <li onclick="selectOption(this)">Featured</li>
+                            <li onclick="selectOption(this)">Date: new to old</li>
+                            <li onclick="selectOption(this)">Date: old to new</li>
+                            <li onclick="selectOption(this)">Price: high to low</li>
+                            <li onclick="selectOption(this)">Price: low to high</li>
+                
+                        </ul>
+            </div>
+
+            <a href="grid.html"><img src="Assets/Images/grid.png" alt="Gridview"></a>
+            <a href="Category.html"><img src="Assets/Images/list.png" alt="Listview"></a>
+        </div>
+
+
+        <div class="main-content">
+
+            <div class="item" data-id="product1" data-name="iPhone 12" data-price="998.0" data-image="Assets/Images/phone.png" 
+            data-size="medium" data-color="blue" data-material="Plastic" data-seller="Artel Market">
+                <img src="Assets/Images/phone.png" alt="iPhone 12">
+                <div class="item-detail">
+                    <h5>iPhone 12</h5>
+                    <h4>$998.0</h4>
+                    <p class="actual-price">$1128.00</p>
+                    <div class="rating">
+                        <span class="star">★★★★★</span>
+                        <p>154 orders</p>
+                        <p style="color: rgb(86, 205, 86);">Free Shipping</p>
+                    </div>
+                    <div class="detail">
+                        <p>Premium smartphone with advanced features including A14 Bionic chip, Super Retina XDR display, and dual-camera system.</p>
+                        <a href="Detail.html?id=product1" class="view-details">View details</a>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                    <img class="fav" src="Assets/Images/favorite.png" alt="Add to favorites" 
+                        data-id="product1" data-name="iPhone 12" data-price="998.0" data-image="Assets/Images/phone.png">
+                </div>
+            </div>
+
+            <div class="item" data-id="product2" data-name="Vivo V19" data-price="328.0" data-image="Assets/Images/mobile.png" 
+            data-size="medium" data-color="blue" data-material="Plastic" data-seller="Vivo">
+                <img src="Assets/Images/mobile.png" alt="iPhone 12">
+                <div class="item-detail">
+                    <h5>Vivo V19</h5>
+                    <h4>$298.0</h4>
+                    <p class="actual-price">$328.00</p>
+                    <div class="rating">
+                        <span class="star">★★★★★</span>
+                        <p>154 orders</p>
+                        <p style="color: rgb(86, 205, 86);">Free Shipping</p>
+                    </div>
+                    <div class="detail">
+                        <p>Premium smartphone with advanced features including A14 Bionic chip, Super Retina XDR display, and dual-camera system.</p>
+                        <a href="Detail.html?id=product2" class="view-details">View details</a>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                    <img class="fav" src="Assets/Images/favorite.png" alt="Add to favorites" 
+                        data-id="product2" data-name="Vivo V19" data-price="328.0" data-image="Assets/Images/mobile.png">
+                </div>
+            </div>
+
+            <div class="item" data-id="product3" data-name="Xiaomi Tab Pro" data-price="128.0" data-image="Assets/Images/tab.png" 
+            data-size="medium" data-color="black" data-material="Plastic" data-seller="Xiaomi Tab Pro">
+                <img src="Assets/Images/tab.png" alt="Xiaomi Tab Pro">
+                <div class="item-detail">
+                    <h5>Xiaomi Tab Pro</h5>
+                    <h4>$198.0</h4>
+                    <p class="actual-price">$228.00</p>
+                    <div class="rating">
+                        <span class="star">★★★★★</span>
+                        <p>154 orders</p>
+                        <p style="color: rgb(86, 205, 86);">Free Shipping</p>
+                    </div>
+                    <div class="detail">
+                        <p>Premium smartphone with advanced features including A14 Bionic chip, Super Retina XDR display, and dual-camera system.</p>
+                        <a href="Detail.html?id=product3" class="view-details">View details</a>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                    <img class="fav" src="Assets/Images/favorite.png" alt="Add to favorites" 
+                        data-id="product3" data-name="Xiaomi Tab Pro" data-price="228.0" data-image="Assets/Images/tab.png">
+                </div>
+            </div>
+
+            <div class="item" data-id="product4" data-name="HP Laptop" data-price="1128.0" data-image="Assets/Images/laptop.png" 
+            data-size="medium" data-color="silver" data-material="steel" data-seller="HP Laptop">
+                <img src="Assets/Images/laptop.png" alt="HP Laptop">
+                <div class="item-detail">
+                    <h5>HP Laptop</h5>
+                    <h4>$1198.0</h4>
+                    <p class="actual-price">$1228.00</p>
+                    <div class="rating">
+                        <span class="star">★★★★★</span>
+                        <p>154 orders</p>
+                        <p style="color: rgb(86, 205, 86);">Free Shipping</p>
+                    </div>
+                    <div class="detail">
+                        <p>Premium smartphone with advanced features including A14 Bionic chip, Super Retina XDR display, and dual-camera system.</p>
+                        <a href="Detail.html?id=product4" class="view-details">View details</a>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                    <img class="fav" src="Assets/Images/favorite.png" alt="Add to favorites" 
+                        data-id="product4" data-name="HP Laptop" data-price="1228.0" data-image="Assets/Images/laptop.png">
+                </div>
+            </div>
+
+            <div class="item" data-id="product5" data-name="Canon Camera" data-price="98.0" data-image="Assets/Images/camera.png" 
+            data-size="medium" data-color="silver" data-material="steel" data-seller="Canon Camera">
+                <img src="Assets/Images/camera.png" alt="Canon Camera">
+                <div class="item-detail">
+                    <h5>Canon Camera</h5>
+                    <h4>$98.0</h4>
+                    <p class="actual-price">$128.00</p>
+                    <div class="rating">
+                        <span class="star">★★★★★</span>
+                        <p>154 orders</p>
+                        <p style="color: rgb(86, 205, 86);">Free Shipping</p>
+                    </div>
+                    <div class="detail">
+                        <p>Premium smartphone with advanced features including A14 Bionic chip, Super Retina XDR display, and dual-camera system.</p>
+                        <a href="Detail.html?id=product5" class="view-details">View details</a>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                    <img class="fav" src="Assets/Images/favorite.png" alt="Add to favorites" 
+                        data-id="product5" data-name="Canon Camera" data-price="1228.0" data-image="Assets/Images/camera.png">
+                </div>
+            </div>
+
+            <div class="item" data-id="product6" data-name="Headphones" data-price="98.0" data-image="Assets/Images/headphones.png" 
+            data-size="medium" data-color="silver" data-material="plastic" data-seller="Headphones">
+                <img src="Assets/Images/headphones.png" alt="Headphones">
+                <div class="item-detail">
+                    <h5>Headphones</h5>
+                    <h4>$58.0</h4>
+                    <p class="actual-price">$65.00</p>
+                    <div class="rating">
+                        <span class="star">★★★★★</span>
+                        <p>154 orders</p>
+                        <p style="color: rgb(86, 205, 86);">Free Shipping</p>
+                    </div>
+                    <div class="detail">
+                        <p>Premium smartphone with advanced features including A14 Bionic chip, Super Retina XDR display, and dual-camera system.</p>
+                        <a href="Detail.html?id=product6" class="view-details">View details</a>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                    <img class="fav" src="Assets/Images/favorite.png" alt="Add to favorites" 
+                        data-id="product6" data-name="Headphones" data-price="65.0" data-image="Assets/Images/headphones.png">
+                </div>
+            </div>
+
+        </div>
+
+        <div class="show-more">
+            <div class="dropdown">
+                <div class="defaultOption2">Show 10</div>
+                    <img class="expand2" src="Assets/Images/expand_more.png" alt="">
+                        <ul class="ul2">
+                            <li onclick="selectOption(this)">Show 10</li>
+                            <li onclick="selectOption(this)">Show 20</li>
+                            <li onclick="selectOption(this)">Show All</li>
+  
+                
+                        </ul>
+            </div>
+        </div>
+
+        <div class="next-page">
+            <span>&lt;</span>
+            <span>1</span>
+            <span>2</span>
+            <span>3</span>
+            <span>&gt;</span>
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="newsletter">
+          <h3>Subscribe on our Newsletter</h3>
+          <p>Get daily news on upcoming offers from many suppliers all over the world</p>
+          <input type="email" placeholder="Email" img src="Assets/Images/Message.png" alt="Email">
+          <button>Subscribe</button>
+        </div>
+
+
+
+        <div class="footer">
+          
+            <img class="logo" src="Assets/Images/logo-colored.png" alt="">
+            <p>Best information about the company <br>goes here</p>
+            <div class="social">
+              <a href=""><img src="Assets/Images/fb.png" alt=""></a>
+              <a href=""><img src="Assets/Images/twitter.png" alt=""></a>
+              <a href=""><img src="Assets/Images/linkedin.png" alt=""></a>
+              <a href=""><img src="Assets/Images/insta.png" alt=""></a>
+              <a href=""><img src="Assets/Images/youtube.png" alt=""></a>
+            </div>
+            <div class="footer-box">
+              <div class="box">
+                <h4>About</h4>
+                <p>About Us</p>
+                <p>Find Store</p>
+                <p>Categories</p>
+                <p>Blogs</p>
+              </div>
+              <div class="box">
+                <h4>Partnership</h4>
+                <p>About Us</p>
+                <p>Find Store</p>
+                <p>Categories</p>
+                <p>Blogs</p>
+              </div>
+              <div class="box">
+                <h4>Information</h4>
+                <p>Help Center</p>
+                <p>Money Refund</p>
+                <p>Shipping</p>
+                <p>Contact Us</p>
+              </div>
+              <div class="box">
+                <h4>For Users</h4>
+                <p>Login</p>
+                <p>Register</p>
+                <p>Settings</p>
+                <p>My Oredrs</p>
+              </div>
+              <div class="box">
+                <h4>Get App</h4>
+                <img src="Assets/Images/playstore.png" alt="">
+                <img src="Assets/Images/apple.png" alt="">
+              </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="design">© 2023 E-Commerce Web Design. All rights reserved.</p>
+                <p class="privacy">Privacy Policy | Terms of Service</p>
+            </div>
+            
+        </div>
+        
+
+
+
+
+        
+        <script src="index2.js"></script>
+        <script src="common.js"></script>
+        
+</body>
+</html>
